@@ -71,6 +71,7 @@ import FeedAiViewController from "./pages/FeedAi/FeedAiViewController";
 import { ThemeProvider } from "./context/ThemeContext";
 import FeedDetailViewController from "./pages/FeedDetail/FeedDetailViewController";
 import LoginViewController from "./pages/Login/LoginController";
+import RecruitAiViewController from "./pages/RecruitAi/RecruitAiViewController";
 
 
 export default function App() {
@@ -108,6 +109,7 @@ export default function App() {
               <Route element={<AppLayout />}>
                 <Route path="/" >             
                   <Route index element={<FeedAiViewController />} /> 
+                  <Route path="recruit-ai" element={<RecruitAiViewController />} />
                   {/* <Route path="feed/detail/:feedId" element={<FeedDetailViewController />} /> */}
                 </Route>
                 

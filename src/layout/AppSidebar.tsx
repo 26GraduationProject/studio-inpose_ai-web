@@ -34,6 +34,11 @@ const navItems: NavItem[] = [
     icon: <GridIcon />,
     name: "피드 AI",
     path: "/",
+  },
+  {
+    icon: <PageIcon />,
+    name: "리크루트 AI",
+    path: "/recruit-ai",
   }
 
 ];
