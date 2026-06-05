@@ -69,9 +69,10 @@ import "react-toastify/dist/ReactToastify.css";   // ⭐ 기본 스타일
 
 import FeedAiViewController from "./pages/FeedAi/FeedAiViewController";
 import { ThemeProvider } from "./context/ThemeContext";
-import FeedDetailViewController from "./pages/FeedDetail/FeedDetailViewController";
 import LoginViewController from "./pages/Login/LoginController";
 import RecruitAiViewController from "./pages/RecruitAi/RecruitAiViewController";
+import UserInsightListViewController from "./pages/UserInsight/UserInsightListViewController";
+import UserInsightDetailViewController from "./pages/UserInsight/UserInsightDetailViewController";
 
 
 export default function App() {
@@ -110,6 +111,8 @@ export default function App() {
                 <Route path="/" >             
                   <Route index element={<FeedAiViewController />} /> 
                   <Route path="recruit-ai" element={<RecruitAiViewController />} />
+                  <Route path="users" element={<UserInsightListViewController />} />
+                  <Route path="user/detail/:userId" element={<UserInsightDetailViewController />} />
                   {/* <Route path="feed/detail/:feedId" element={<FeedDetailViewController />} /> */}
                 </Route>
                 

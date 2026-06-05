@@ -39,6 +39,11 @@ const navItems: NavItem[] = [
     icon: <PageIcon />,
     name: "리크루트 AI",
     path: "/recruit-ai",
+  },
+  {
+    icon: <UserCircleIcon />,
+    name: "유저 인사이트",
+    path: "/users",
   }
 
 ];
